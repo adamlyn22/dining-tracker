@@ -692,6 +692,17 @@
     "sugar": 5,
     "sodium": 95
   },
+  "217": {
+    "name": "Bok Choy",
+    "servingSize": "¼ cup",
+    "calories": 0,
+    "protein": 0,
+    "carbs": 0.62,
+    "fat": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "sodium": 20
+  },
   "218": {
     "name": "Beef Teriyaki",
     "servingSize": "1 cup",
@@ -1385,6 +1396,17 @@
     "sugar": 0,
     "sodium": 0
   },
+  "400": {
+    "name": "Rice Noodles",
+    "servingSize": "0.5 cup",
+    "calories": 70,
+    "protein": 1,
+    "carbs": 16,
+    "fat": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "sodium": 10
+  },
   "403": {
     "name": "Steamed Fresh Broccoli",
     "servingSize": "½ cup",
@@ -1439,6 +1461,17 @@
     "fiber": 3,
     "sugar": 6,
     "sodium": 590
+  },
+  "418": {
+    "name": "Dill Pickle Slices",
+    "servingSize": "2 Tbsp",
+    "calories": 0,
+    "protein": 0,
+    "carbs": 0.57,
+    "fat": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "sodium": 320
   },
   "420": {
     "name": "Lettuce",
@@ -2055,6 +2088,17 @@
     "fiber": 0,
     "sugar": 17,
     "sodium": 95
+  },
+  "633": {
+    "name": "Chipotle BBQ Sauce",
+    "servingSize": "28.35 g",
+    "calories": 45,
+    "protein": 0,
+    "carbs": 10,
+    "fat": 0.5,
+    "fiber": 0,
+    "sugar": 8,
+    "sodium": 170
   },
   "634": {
     "name": "Bacon Potato Salad",
@@ -3398,6 +3442,17 @@
     "sugar": 20,
     "sodium": 105
   },
+  "1113": {
+    "name": "Whole Rotisserie Chicken",
+    "servingSize": "6.09 oz",
+    "calories": 350,
+    "protein": 29,
+    "carbs": 0,
+    "fat": 27,
+    "fiber": 0,
+    "sugar": 0,
+    "sodium": 490
+  },
   "1115": {
     "name": "Roasted Cauliflower",
     "servingSize": "½ cup",
@@ -4332,6 +4387,17 @@
     "fiber": 0,
     "sugar": 0,
     "sodium": 0
+  },
+  "1614": {
+    "name": "Pickled Carrot & Daikon",
+    "servingSize": "½ cup",
+    "calories": 60,
+    "protein": 0,
+    "carbs": 11,
+    "fat": 0,
+    "fiber": 0.91,
+    "sugar": 10,
+    "sodium": 35
   },
   "1620": {
     "name": "Sweet & Sour Meatballs",
@@ -6566,6 +6632,17 @@
     "sugar": 7,
     "sodium": 380
   },
+  "3201": {
+    "name": "Kimchi",
+    "servingSize": "0.5 cup",
+    "calories": 25,
+    "protein": 1,
+    "carbs": 4,
+    "fat": 0,
+    "fiber": 1,
+    "sugar": 2,
+    "sodium": 260
+  },
   "3226": {
     "name": "Buffalo Wings",
     "servingSize": "188.02 g",
@@ -8326,6 +8403,28 @@
     "sugar": 6,
     "sodium": 260
   },
+  "5338": {
+    "name": "Pho Vegetable Broth",
+    "servingSize": "8 oz",
+    "calories": 90,
+    "protein": 1,
+    "carbs": 17,
+    "fat": 2,
+    "fiber": 4,
+    "sugar": 2,
+    "sodium": 640
+  },
+  "5339": {
+    "name": "Chicken Broth",
+    "servingSize": "8 oz",
+    "calories": 40,
+    "protein": 1,
+    "carbs": 4,
+    "fat": 2,
+    "fiber": 0,
+    "sugar": 1,
+    "sodium": 320
+  },
   "5342": {
     "name": "Crispy Onion Rings",
     "servingSize": "1 Serving",
@@ -8447,6 +8546,17 @@
     "sugar": 4,
     "sodium": 600
   },
+  "5380": {
+    "name": "Baked Cubed Tofu",
+    "servingSize": "1 Serving",
+    "calories": 130,
+    "protein": 13,
+    "carbs": 2,
+    "fat": 8,
+    "fiber": 2,
+    "sugar": 0,
+    "sodium": 40
+  },
   "5385": {
     "name": "Southwest Green Beans",
     "servingSize": "½ cup",
@@ -8457,6 +8567,17 @@
     "fiber": 3,
     "sugar": 2,
     "sodium": 5
+  },
+  "5386": {
+    "name": "Grilled Black Bean Burger",
+    "servingSize": "1 each",
+    "calories": 290,
+    "protein": 17,
+    "carbs": 46,
+    "fat": 6,
+    "fiber": 8,
+    "sugar": 5,
+    "sodium": 1050
   },
   "5392": {
     "name": "Chicken & Veggie Stir Fry",
@@ -9063,6 +9184,17 @@
     "sugar": 0,
     "sodium": 0
   },
+  "5564": {
+    "name": "Soy Egg",
+    "servingSize": "1 Serving",
+    "calories": 90,
+    "protein": 8,
+    "carbs": 1,
+    "fat": 5,
+    "fiber": 0,
+    "sugar": 0.76,
+    "sodium": 550
+  },
   "5566": {
     "name": "Seasoned Rice",
     "servingSize": "1 Serving",
@@ -9382,6 +9514,17 @@
     "sugar": 5,
     "sodium": 560
   },
+  "5694": {
+    "name": "Southern Cornbread Muffin",
+    "servingSize": "1 each",
+    "calories": 210,
+    "protein": 4,
+    "carbs": 34,
+    "fat": 6,
+    "fiber": 0,
+    "sugar": 12,
+    "sodium": 410
+  },
   "5696": {
     "name": "Vegan Stuffed Mushrooms",
     "servingSize": "1 Serving",
@@ -9425,6 +9568,17 @@
     "fiber": 1,
     "sugar": 0.59,
     "sodium": 70
+  },
+  "5740": {
+    "name": "Soy Shiitake",
+    "servingSize": "½ cup",
+    "calories": 90,
+    "protein": 2,
+    "carbs": 2,
+    "fat": 8,
+    "fiber": 0,
+    "sugar": 2,
+    "sodium": 45
   },
   "5749": {
     "name": "Sauteed Mushrooms",
@@ -9568,6 +9722,17 @@
     "fiber": 0.68,
     "sugar": 1,
     "sodium": 0
+  },
+  "5849": {
+    "name": "Udon Noodles",
+    "servingSize": "½ cup",
+    "calories": 90,
+    "protein": 3,
+    "carbs": 18,
+    "fat": 0.5,
+    "fiber": 0.56,
+    "sugar": 0,
+    "sodium": 135
   },
   "5857": {
     "name": "Sweet Plantain",
@@ -11197,6 +11362,17 @@
     "sugar": 1,
     "sodium": 390
   },
+  "6600": {
+    "name": "Birria Ramen Broth",
+    "servingSize": "8 oz",
+    "calories": 40,
+    "protein": 2,
+    "carbs": 7,
+    "fat": 1.5,
+    "fiber": 0.93,
+    "sugar": 2,
+    "sodium": 300
+  },
   "6602": {
     "name": "Baby Corn",
     "servingSize": "2 Tbsp",
@@ -11670,6 +11846,17 @@
     "sugar": 3,
     "sodium": 970
   },
+  "6860": {
+    "name": "Curried Chickpeas",
+    "servingSize": "1 serving",
+    "calories": 60,
+    "protein": 2,
+    "carbs": 10,
+    "fat": 1.5,
+    "fiber": 2,
+    "sugar": 2,
+    "sodium": 150
+  },
   "6870": {
     "name": "Maple-Roasted Squash",
     "servingSize": "0.5 cup",
@@ -11867,6 +12054,17 @@
     "fiber": 0,
     "sugar": 0.61,
     "sodium": 240
+  },
+  "7025": {
+    "name": "Smoked BBQ Pork",
+    "servingSize": "1 serving",
+    "calories": 320,
+    "protein": 31,
+    "carbs": 0,
+    "fat": 20,
+    "fiber": 0,
+    "sugar": 0,
+    "sodium": 190
   },
   "7028": {
     "name": "Grilled Portobello Philly",
@@ -12957,6 +13155,17 @@
     "sugar": 3,
     "sodium": 250
   },
+  "7447": {
+    "name": "Chashu Pork Shoulder",
+    "servingSize": "24 serving",
+    "calories": 7210,
+    "protein": 647,
+    "carbs": 81,
+    "fat": 450,
+    "fiber": 5,
+    "sugar": 54,
+    "sodium": 6870
+  },
   "7467": {
     "name": "Strawberry Oat Pancakes",
     "servingSize": "1 each",
@@ -12967,6 +13176,17 @@
     "fiber": 2,
     "sugar": 8,
     "sodium": 490
+  },
+  "7482": {
+    "name": "Chef Luis Grilled Vegetables",
+    "servingSize": "0.33 cup",
+    "calories": 35,
+    "protein": 2,
+    "carbs": 6,
+    "fat": 1,
+    "fiber": 2,
+    "sugar": 3,
+    "sodium": 25
   },
   "7483": {
     "name": "Apple Cinnamon Pancakes",
@@ -13198,6 +13418,17 @@
     "fiber": 4,
     "sugar": 6,
     "sodium": 115
+  },
+  "7662": {
+    "name": "South Carolina BBQ Sauce",
+    "servingSize": "1 floz",
+    "calories": 35,
+    "protein": 0,
+    "carbs": 3,
+    "fat": 1.5,
+    "fiber": 0,
+    "sugar": 2,
+    "sodium": 200
   },
   "7664": {
     "name": "Pineapple Jalapeno Chicken",
@@ -13451,6 +13682,17 @@
     "fiber": 3,
     "sugar": 60,
     "sodium": 65
+  },
+  "7708": {
+    "name": "Braised Chicken Tinga",
+    "servingSize": "3 oz",
+    "calories": 360,
+    "protein": 13,
+    "carbs": 4,
+    "fat": 34,
+    "fiber": 0.96,
+    "sugar": 1,
+    "sodium": 310
   },
   "7710": {
     "name": "Crispy Korean BBQ Turkey",
