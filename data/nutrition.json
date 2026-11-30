@@ -7281,6 +7281,17 @@
     "sugar": 1,
     "sodium": 0
   },
+  "3802": {
+    "name": "Diced Fried Potatoes",
+    "servingSize": "½ cup",
+    "calories": 140,
+    "protein": 2,
+    "carbs": 23,
+    "fat": 5,
+    "fiber": 2,
+    "sugar": 1,
+    "sodium": 250
+  },
   "3804": {
     "name": "Beyond Sausage®",
     "servingSize": "1 Serving",
@@ -8446,6 +8457,17 @@
     "fiber": 2,
     "sugar": 2,
     "sodium": 80
+  },
+  "5350": {
+    "name": "Crispy Shoestring French Fries",
+    "servingSize": "1 Serving",
+    "calories": 210,
+    "protein": 1,
+    "carbs": 20,
+    "fat": 12,
+    "fiber": 1,
+    "sugar": 1,
+    "sodium": 390
   },
   "5351": {
     "name": "Fresh Collard Greens",
@@ -11054,6 +11076,17 @@
     "sugar": 5,
     "sodium": 470
   },
+  "6449": {
+    "name": "Turkey Cheeseburger",
+    "servingSize": "1 each",
+    "calories": 350,
+    "protein": 21,
+    "carbs": 31,
+    "fat": 15,
+    "fiber": 1,
+    "sugar": 4,
+    "sodium": 690
+  },
   "6458": {
     "name": "Red Pickled Cabbage",
     "servingSize": "1 Serving",
@@ -13617,6 +13650,17 @@
     "sugar": 2,
     "sodium": 430
   },
+  "7700": {
+    "name": "Brown Stewed Chicken",
+    "servingSize": "1 cup",
+    "calories": 130,
+    "protein": 7,
+    "carbs": 14,
+    "fat": 6,
+    "fiber": 1,
+    "sugar": 10,
+    "sodium": 420
+  },
   "7701": {
     "name": "Red Thai Quinoa & Vegetable Blend",
     "servingSize": "1 serving",
@@ -14254,6 +14298,17 @@
     "fiber": 0,
     "sugar": 0.99,
     "sodium": 310
+  },
+  "7879": {
+    "name": "Jerk Tofu",
+    "servingSize": "3 oz",
+    "calories": 220,
+    "protein": 15,
+    "carbs": 19,
+    "fat": 8,
+    "fiber": 2,
+    "sugar": 0,
+    "sodium": 3020
   },
   "7880": {
     "name": "Baby Bok Choy",
@@ -17048,5 +17103,71 @@
     "fiber": 0,
     "sugar": 0.95,
     "sodium": 230
+  },
+  "8272": {
+    "name": "Strawberry Overnight Oats",
+    "servingSize": "4 floz",
+    "calories": 190,
+    "protein": 8,
+    "carbs": 29,
+    "fat": 6,
+    "fiber": 5,
+    "sugar": 13,
+    "sodium": 85
+  },
+  "8273": {
+    "name": "Jamaican Beef Patties",
+    "servingSize": "1 each",
+    "calories": 260,
+    "protein": 9,
+    "carbs": 17,
+    "fat": 17,
+    "fiber": 1,
+    "sugar": 0.52,
+    "sodium": 320
+  },
+  "8274": {
+    "name": "Caribbean Peas and Rice",
+    "servingSize": "0.5 cup",
+    "calories": 230,
+    "protein": 6,
+    "carbs": 40,
+    "fat": 5,
+    "fiber": 4,
+    "sugar": 2,
+    "sodium": 640
+  },
+  "8276": {
+    "name": "Strawberry Icecream",
+    "servingSize": "0.5 cup",
+    "calories": 120,
+    "protein": 1,
+    "carbs": 14,
+    "fat": 5,
+    "fiber": 0,
+    "sugar": 0,
+    "sodium": 30
+  },
+  "8277": {
+    "name": "Cookies and Cream Ice Cream",
+    "servingSize": "0.5 cup",
+    "calories": 180,
+    "protein": 2,
+    "carbs": 22,
+    "fat": 10,
+    "fiber": 0,
+    "sugar": 14,
+    "sodium": 80
+  },
+  "8278": {
+    "name": "Vanilla Ice Cream",
+    "servingSize": "0.5 cup",
+    "calories": 130,
+    "protein": 2,
+    "carbs": 16,
+    "fat": 7,
+    "fiber": 0,
+    "sugar": 10,
+    "sodium": 35
   }
 }
