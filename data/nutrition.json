@@ -3904,6 +3904,17 @@
     "sugar": 0,
     "sodium": 270
   },
+  "1271": {
+    "name": "Avocado Black Bean Burger",
+    "servingSize": "1 each",
+    "calories": 320,
+    "protein": 17,
+    "carbs": 46,
+    "fat": 10,
+    "fiber": 10,
+    "sugar": 5,
+    "sodium": 10230
+  },
   "1274": {
     "name": "Chocolate Brownie",
     "servingSize": "1 each",
@@ -14947,6 +14958,17 @@
     "fiber": 3,
     "sugar": 2,
     "sodium": 50
+  },
+  "7976": {
+    "name": "Just Egg® & Sausage Sandwich",
+    "servingSize": "1 each",
+    "calories": 540,
+    "protein": 14,
+    "carbs": 46,
+    "fat": 34,
+    "fiber": 4,
+    "sugar": 3,
+    "sodium": 1170
   },
   "7978": {
     "name": "Seasoned Home Fries",
