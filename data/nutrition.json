@@ -7776,6 +7776,17 @@
     "sugar": 1,
     "sodium": 30
   },
+  "4604": {
+    "name": "Barilla Elbow Pasta",
+    "servingSize": "½ cup",
+    "calories": 90,
+    "protein": 3,
+    "carbs": 19,
+    "fat": 0,
+    "fiber": 0.78,
+    "sugar": 1,
+    "sodium": 0
+  },
   "4641": {
     "name": "Roasted Green Beans",
     "servingSize": "½ cup",
@@ -10438,6 +10449,17 @@
     "sugar": 4,
     "sodium": 500
   },
+  "6085": {
+    "name": "Romaine Lettuce",
+    "servingSize": "2 oz",
+    "calories": 10,
+    "protein": 1,
+    "carbs": 2,
+    "fat": 0,
+    "fiber": 0.74,
+    "sugar": 0,
+    "sodium": 15
+  },
   "6115": {
     "name": "Pasta Noodle",
     "servingSize": "1 Serving",
@@ -11328,6 +11350,17 @@
     "fiber": 4,
     "sugar": 4,
     "sodium": 200
+  },
+  "6571": {
+    "name": "Pulled Pork",
+    "servingSize": "1 Serving",
+    "calories": 300,
+    "protein": 27,
+    "carbs": 2,
+    "fat": 20,
+    "fiber": 0,
+    "sugar": 0,
+    "sodium": 250
   },
   "6581": {
     "name": "Hibachi Steak",

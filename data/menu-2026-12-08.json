@@ -2,13 +2,6 @@
   "date": "2026-12-08",
   "items": [
     {
-      "name": "Scrambled Eggs",
-      "station": "Comfort",
-      "mealPeriod": "breakfast",
-      "locationId": "leos",
-      "recipeId": "6774"
-    },
-    {
       "name": "Corned Beef Hash",
       "station": "Comfort",
       "mealPeriod": "breakfast",
@@ -16,11 +9,11 @@
       "recipeId": "2693"
     },
     {
-      "name": "Crispy Tater Tots",
+      "name": "Scrambled Eggs",
       "station": "Comfort",
       "mealPeriod": "breakfast",
       "locationId": "leos",
-      "recipeId": "11"
+      "recipeId": "6774"
     },
     {
       "name": "Strawberry Oat Pancakes",
@@ -30,11 +23,11 @@
       "recipeId": "7467"
     },
     {
-      "name": "Southern Biscuit",
+      "name": "Crispy Tater Tots",
       "station": "Comfort",
       "mealPeriod": "breakfast",
       "locationId": "leos",
-      "recipeId": "2361"
+      "recipeId": "11"
     },
     {
       "name": "Sausage Gravy",
@@ -42,6 +35,13 @@
       "mealPeriod": "breakfast",
       "locationId": "leos",
       "recipeId": "7418"
+    },
+    {
+      "name": "Southern Biscuit",
+      "station": "Comfort",
+      "mealPeriod": "breakfast",
+      "locationId": "leos",
+      "recipeId": "2361"
     },
     {
       "name": "Golden Waffles",
@@ -240,11 +240,11 @@
       "recipeId": "3804"
     },
     {
-      "name": "Just Egg® & Sausage Sandwich",
+      "name": "Pork Sausage Links",
       "station": "True Balance",
       "mealPeriod": "breakfast",
       "locationId": "leos",
-      "recipeId": "7976"
+      "recipeId": "5268"
     },
     {
       "name": "Fresh Fruit Salad",
@@ -261,11 +261,32 @@
       "recipeId": "5581"
     },
     {
+      "name": "True Balance Pancake",
+      "station": "True Balance",
+      "mealPeriod": "breakfast",
+      "locationId": "leos",
+      "recipeId": "8185"
+    },
+    {
+      "name": "Applesauce",
+      "station": "True Balance",
+      "mealPeriod": "breakfast",
+      "locationId": "leos",
+      "recipeId": "5301"
+    },
+    {
       "name": "Nonfat Yogurt Strawberry",
       "station": "Produce Market",
       "mealPeriod": "breakfast",
       "locationId": "leos",
       "recipeId": "351"
+    },
+    {
+      "name": "Fresh Fruit Salad",
+      "station": "Produce Market",
+      "mealPeriod": "breakfast",
+      "locationId": "leos",
+      "recipeId": "297"
     },
     {
       "name": "Nonfat Greek Yogurt",
@@ -289,13 +310,6 @@
       "recipeId": "1532"
     },
     {
-      "name": "Strawberries",
-      "station": "Produce Market",
-      "mealPeriod": "breakfast",
-      "locationId": "leos",
-      "recipeId": "7961"
-    },
-    {
       "name": "Fresh Cantaloupe",
       "station": "Produce Market",
       "mealPeriod": "breakfast",
@@ -303,11 +317,25 @@
       "recipeId": "6425"
     },
     {
+      "name": "Honeydew Melon",
+      "station": "Produce Market",
+      "mealPeriod": "breakfast",
+      "locationId": "leos",
+      "recipeId": "347"
+    },
+    {
       "name": "Grits",
       "station": "Produce Market",
       "mealPeriod": "breakfast",
       "locationId": "leos",
       "recipeId": "5272"
+    },
+    {
+      "name": "Shredded Cheddar Cheese",
+      "station": "Produce Market",
+      "mealPeriod": "breakfast",
+      "locationId": "leos",
+      "recipeId": "179"
     },
     {
       "name": "Old Fashioned Oatmeal",
@@ -401,13 +429,6 @@
       "recipeId": "3735"
     },
     {
-      "name": "Scrambled Eggs",
-      "station": "Comfort",
-      "mealPeriod": "other",
-      "locationId": "leos",
-      "recipeId": "6774"
-    },
-    {
       "name": "Corned Beef Hash",
       "station": "Comfort",
       "mealPeriod": "other",
@@ -415,11 +436,11 @@
       "recipeId": "2693"
     },
     {
-      "name": "Crispy Tater Tots",
+      "name": "Scrambled Eggs",
       "station": "Comfort",
       "mealPeriod": "other",
       "locationId": "leos",
-      "recipeId": "11"
+      "recipeId": "6774"
     },
     {
       "name": "Strawberry Oat Pancakes",
@@ -429,11 +450,11 @@
       "recipeId": "7467"
     },
     {
-      "name": "Southern Biscuit",
+      "name": "Crispy Tater Tots",
       "station": "Comfort",
       "mealPeriod": "other",
       "locationId": "leos",
-      "recipeId": "2361"
+      "recipeId": "11"
     },
     {
       "name": "Sausage Gravy",
@@ -441,6 +462,13 @@
       "mealPeriod": "other",
       "locationId": "leos",
       "recipeId": "7418"
+    },
+    {
+      "name": "Southern Biscuit",
+      "station": "Comfort",
+      "mealPeriod": "other",
+      "locationId": "leos",
+      "recipeId": "2361"
     },
     {
       "name": "Golden Waffles",
@@ -513,11 +541,11 @@
       "recipeId": "44"
     },
     {
-      "name": "Primavera Pizza",
+      "name": "Mushroom & Onion Pizza",
       "station": "Oven",
       "mealPeriod": "other",
       "locationId": "leos",
-      "recipeId": "7530"
+      "recipeId": "1105"
     },
     {
       "name": "Ranch Crusted Chicken Drumsticks",
@@ -639,6 +667,13 @@
       "recipeId": "7063"
     },
     {
+      "name": "Harissa Hummus",
+      "station": "Hummus Station",
+      "mealPeriod": "lunch",
+      "locationId": "leos",
+      "recipeId": "8092"
+    },
+    {
       "name": "Diced Red Onion",
       "station": "Hummus Station",
       "mealPeriod": "lunch",
@@ -674,13 +709,6 @@
       "recipeId": "7873"
     },
     {
-      "name": "Moroccan Hummus",
-      "station": "Hummus Station",
-      "mealPeriod": "lunch",
-      "locationId": "leos",
-      "recipeId": "8020"
-    },
-    {
       "name": "Classic Cheese Pizza",
       "station": "Oven",
       "mealPeriod": "lunch",
@@ -695,25 +723,32 @@
       "recipeId": "44"
     },
     {
-      "name": "Primavera Pizza",
+      "name": "Mushroom & Onion Pizza",
       "station": "Oven",
       "mealPeriod": "lunch",
       "locationId": "leos",
-      "recipeId": "7530"
+      "recipeId": "1105"
     },
     {
-      "name": "Grilled Reuben",
+      "name": "Southwest Turkey Burger",
       "station": "Grill",
       "mealPeriod": "lunch",
       "locationId": "leos",
-      "recipeId": "6259"
+      "recipeId": "8030"
     },
     {
-      "name": "Avocado Black Bean Burger",
+      "name": "Crispy Shoestring French Fries",
       "station": "Grill",
       "mealPeriod": "lunch",
       "locationId": "leos",
-      "recipeId": "1271"
+      "recipeId": "5333"
+    },
+    {
+      "name": "Crispy Sweet Potato Fries",
+      "station": "Grill",
+      "mealPeriod": "lunch",
+      "locationId": "leos",
+      "recipeId": "789"
     },
     {
       "name": "Sliced Red Onion",
@@ -730,18 +765,18 @@
       "recipeId": "7053"
     },
     {
-      "name": "Crispy Sweet Potato Fries",
+      "name": "Plant-Based Beyond Burger® Patty",
       "station": "Grill",
       "mealPeriod": "lunch",
       "locationId": "leos",
-      "recipeId": "789"
+      "recipeId": "3697"
     },
     {
-      "name": "Southwest Turkey Burger",
+      "name": "Hamburger Roll",
       "station": "Grill",
       "mealPeriod": "lunch",
       "locationId": "leos",
-      "recipeId": "8030"
+      "recipeId": "3678"
     },
     {
       "name": "Cheesy Chicken Tortilla Soup",
@@ -758,11 +793,11 @@
       "recipeId": "7998"
     },
     {
-      "name": "Red Lentil Pasta",
+      "name": "Cavatappi",
       "station": "Pasta",
       "mealPeriod": "lunch",
       "locationId": "leos",
-      "recipeId": "3659"
+      "recipeId": "6061"
     },
     {
       "name": "Cheese Tortellini",
@@ -777,6 +812,13 @@
       "mealPeriod": "lunch",
       "locationId": "leos",
       "recipeId": "369"
+    },
+    {
+      "name": "Meatballs",
+      "station": "Pasta",
+      "mealPeriod": "lunch",
+      "locationId": "leos",
+      "recipeId": "2609"
     },
     {
       "name": "Tofu",
@@ -800,6 +842,13 @@
       "recipeId": "7045"
     },
     {
+      "name": "Beef Bolognese",
+      "station": "Pasta",
+      "mealPeriod": "lunch",
+      "locationId": "leos",
+      "recipeId": "3045"
+    },
+    {
       "name": "Marinara Sauce",
       "station": "Pasta",
       "mealPeriod": "lunch",
@@ -812,13 +861,6 @@
       "mealPeriod": "lunch",
       "locationId": "leos",
       "recipeId": "6117"
-    },
-    {
-      "name": "Braised Pork Ragu",
-      "station": "Pasta",
-      "mealPeriod": "lunch",
-      "locationId": "leos",
-      "recipeId": "7437"
     },
     {
       "name": "Spicy Sweet Potato & Bean Taco",
@@ -856,13 +898,6 @@
       "recipeId": "57"
     },
     {
-      "name": "Fruity Froot Loops® Bar",
-      "station": "Sweets",
-      "mealPeriod": "lunch",
-      "locationId": "leos",
-      "recipeId": "1109"
-    },
-    {
       "name": "Yellow Sheet Cake Mix",
       "station": "Sweets",
       "mealPeriod": "lunch",
@@ -884,11 +919,60 @@
       "recipeId": "5599"
     },
     {
+      "name": "Pulled Pork",
+      "station": "True Balance",
+      "mealPeriod": "lunch",
+      "locationId": "leos",
+      "recipeId": "6571"
+    },
+    {
+      "name": "Cilantro-Lime Brown Rice",
+      "station": "True Balance",
+      "mealPeriod": "lunch",
+      "locationId": "leos",
+      "recipeId": "5658"
+    },
+    {
+      "name": "Charro Beans",
+      "station": "True Balance",
+      "mealPeriod": "lunch",
+      "locationId": "leos",
+      "recipeId": "1058"
+    },
+    {
+      "name": "Salsa Verde",
+      "station": "True Balance",
+      "mealPeriod": "lunch",
+      "locationId": "leos",
+      "recipeId": "901"
+    },
+    {
       "name": "Crunchy Taco Shell",
       "station": "True Balance",
       "mealPeriod": "lunch",
       "locationId": "leos",
       "recipeId": "183"
+    },
+    {
+      "name": "Vegan Daiya Cheddar Cheese*",
+      "station": "True Balance",
+      "mealPeriod": "lunch",
+      "locationId": "leos",
+      "recipeId": "3295"
+    },
+    {
+      "name": "Romaine Lettuce",
+      "station": "True Balance",
+      "mealPeriod": "lunch",
+      "locationId": "leos",
+      "recipeId": "6085"
+    },
+    {
+      "name": "Jalapenos",
+      "station": "True Balance",
+      "mealPeriod": "lunch",
+      "locationId": "leos",
+      "recipeId": "6720"
     },
     {
       "name": "Grilled Seasoned Chicken Breast",
@@ -910,62 +994,6 @@
       "mealPeriod": "lunch",
       "locationId": "leos",
       "recipeId": "8162"
-    },
-    {
-      "name": "Tumeric & Quinoa Basmati Rice",
-      "station": "True Balance MTO",
-      "mealPeriod": "lunch",
-      "locationId": "leos",
-      "recipeId": "2468"
-    },
-    {
-      "name": "Grilled Spicy Lemon Chicken",
-      "station": "True Balance MTO",
-      "mealPeriod": "lunch",
-      "locationId": "leos",
-      "recipeId": "671"
-    },
-    {
-      "name": "Spring Salad Mix",
-      "station": "True Balance MTO",
-      "mealPeriod": "lunch",
-      "locationId": "leos",
-      "recipeId": "289"
-    },
-    {
-      "name": "Pitted Kalamata Olives",
-      "station": "True Balance MTO",
-      "mealPeriod": "lunch",
-      "locationId": "leos",
-      "recipeId": "5824"
-    },
-    {
-      "name": "Roasted Red Peppers",
-      "station": "True Balance MTO",
-      "mealPeriod": "lunch",
-      "locationId": "leos",
-      "recipeId": "2551"
-    },
-    {
-      "name": "Kachumber Salad",
-      "station": "True Balance MTO",
-      "mealPeriod": "lunch",
-      "locationId": "leos",
-      "recipeId": "1775"
-    },
-    {
-      "name": "Vegan Green Goddess Dressing",
-      "station": "True Balance MTO",
-      "mealPeriod": "lunch",
-      "locationId": "leos",
-      "recipeId": "5047"
-    },
-    {
-      "name": "Sun dried Tomato Vinaigrette",
-      "station": "True Balance MTO",
-      "mealPeriod": "lunch",
-      "locationId": "leos",
-      "recipeId": "7515"
     },
     {
       "name": "Aloo Gobi",
@@ -1073,11 +1101,11 @@
       "recipeId": "7037"
     },
     {
-      "name": "Nonfat Greek Yogurt",
+      "name": "Oven-Roasted Herbed Turkey Breast",
       "station": "Produce Market",
       "mealPeriod": "lunch",
       "locationId": "leos",
-      "recipeId": "5303"
+      "recipeId": "6667"
     },
     {
       "name": "Greek Yogurt Nonfat Vanilla",
@@ -1164,13 +1192,6 @@
       "recipeId": "287"
     },
     {
-      "name": "Diced Chicken",
-      "station": "Produce Market",
-      "mealPeriod": "lunch",
-      "locationId": "leos",
-      "recipeId": "369"
-    },
-    {
       "name": "Chopped Hard Cooked Egg",
       "station": "Produce Market",
       "mealPeriod": "lunch",
@@ -1183,13 +1204,6 @@
       "mealPeriod": "lunch",
       "locationId": "leos",
       "recipeId": "179"
-    },
-    {
-      "name": "Shredded Parmesan Cheese",
-      "station": "Produce Market",
-      "mealPeriod": "lunch",
-      "locationId": "leos",
-      "recipeId": "8121"
     },
     {
       "name": "Croutons",
@@ -1360,11 +1374,25 @@
       "recipeId": "6661"
     },
     {
+      "name": "Greek Salad",
+      "station": "Halal",
+      "mealPeriod": "dinner",
+      "locationId": "leos",
+      "recipeId": "3441"
+    },
+    {
       "name": "Hummus",
       "station": "Hummus Station",
       "mealPeriod": "dinner",
       "locationId": "leos",
       "recipeId": "480"
+    },
+    {
+      "name": "Harissa Hummus",
+      "station": "Hummus Station",
+      "mealPeriod": "dinner",
+      "locationId": "leos",
+      "recipeId": "8092"
     },
     {
       "name": "Tofu",
@@ -1402,18 +1430,18 @@
       "recipeId": "7086"
     },
     {
+      "name": "Edamame",
+      "station": "Hummus Station",
+      "mealPeriod": "dinner",
+      "locationId": "leos",
+      "recipeId": "1039"
+    },
+    {
       "name": "Marinated Mixed Olives",
       "station": "Hummus Station",
       "mealPeriod": "dinner",
       "locationId": "leos",
       "recipeId": "7873"
-    },
-    {
-      "name": "Moroccan Hummus",
-      "station": "Hummus Station",
-      "mealPeriod": "dinner",
-      "locationId": "leos",
-      "recipeId": "8020"
     },
     {
       "name": "Classic Cheese Pizza",
@@ -1493,11 +1521,11 @@
       "recipeId": "7998"
     },
     {
-      "name": "Red Lentil Pasta",
+      "name": "Barilla Elbow Pasta",
       "station": "Pasta",
       "mealPeriod": "dinner",
       "locationId": "leos",
-      "recipeId": "3659"
+      "recipeId": "4604"
     },
     {
       "name": "Cheese Tortellini",
@@ -1547,6 +1575,13 @@
       "mealPeriod": "dinner",
       "locationId": "leos",
       "recipeId": "6117"
+    },
+    {
+      "name": "Beef Bolognese",
+      "station": "Pasta",
+      "mealPeriod": "dinner",
+      "locationId": "leos",
+      "recipeId": "3045"
     },
     {
       "name": "Tofu",
@@ -1605,6 +1640,13 @@
       "recipeId": "1109"
     },
     {
+      "name": "Chocolate Sheet Cake",
+      "station": "Sweets",
+      "mealPeriod": "dinner",
+      "locationId": "leos",
+      "recipeId": "5961"
+    },
+    {
       "name": "Chile Verde Chicken Drumstick",
       "station": "True Balance",
       "mealPeriod": "dinner",
@@ -1640,11 +1682,11 @@
       "recipeId": "86"
     },
     {
-      "name": "Fudge Brownie Cookie",
+      "name": "Chocolate Chunk Cookie",
       "station": "True Balance",
       "mealPeriod": "dinner",
       "locationId": "leos",
-      "recipeId": "8161"
+      "recipeId": "8162"
     },
     {
       "name": "Tumeric & Quinoa Basmati Rice",
@@ -1808,11 +1850,11 @@
       "recipeId": "7037"
     },
     {
-      "name": "Nonfat Greek Yogurt",
+      "name": "Oven-Roasted Herbed Turkey Breast",
       "station": "Produce Market",
       "mealPeriod": "dinner",
       "locationId": "leos",
-      "recipeId": "5303"
+      "recipeId": "6667"
     },
     {
       "name": "Greek Yogurt Nonfat Vanilla",
@@ -1899,13 +1941,6 @@
       "recipeId": "287"
     },
     {
-      "name": "Diced Chicken",
-      "station": "Produce Market",
-      "mealPeriod": "dinner",
-      "locationId": "leos",
-      "recipeId": "369"
-    },
-    {
       "name": "Chopped Hard Cooked Egg",
       "station": "Produce Market",
       "mealPeriod": "dinner",
@@ -1918,13 +1953,6 @@
       "mealPeriod": "dinner",
       "locationId": "leos",
       "recipeId": "179"
-    },
-    {
-      "name": "Shredded Parmesan Cheese",
-      "station": "Produce Market",
-      "mealPeriod": "dinner",
-      "locationId": "leos",
-      "recipeId": "8121"
     },
     {
       "name": "Croutons",
