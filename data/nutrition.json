@@ -3420,6 +3420,17 @@
     "sugar": 0,
     "sodium": 70
   },
+  "1104": {
+    "name": "Onion, Jalapeno & Sausage Pizza",
+    "servingSize": "1 each",
+    "calories": 350,
+    "protein": 14,
+    "carbs": 37,
+    "fat": 16,
+    "fiber": 2,
+    "sugar": 4,
+    "sodium": 910
+  },
   "1105": {
     "name": "Mushroom & Onion Pizza",
     "servingSize": "1 serving",
@@ -15442,6 +15453,17 @@
     "fiber": 20,
     "sugar": 27,
     "sodium": 270
+  },
+  "8037": {
+    "name": "Chicken Bacon Ranch Flatbread",
+    "servingSize": "1 serving",
+    "calories": 480,
+    "protein": 27,
+    "carbs": 29,
+    "fat": 28,
+    "fiber": 3,
+    "sugar": 4,
+    "sodium": 820
   },
   "8040": {
     "name": "Southern Plant-Based Meatloaf",
