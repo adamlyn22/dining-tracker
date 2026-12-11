@@ -17257,5 +17257,16 @@
     "fiber": 0,
     "sugar": 10,
     "sodium": 35
+  },
+  "8286": {
+    "name": "Apple Chai Pancakes",
+    "servingSize": "1 each",
+    "calories": 130,
+    "protein": 3,
+    "carbs": 24,
+    "fat": 2.5,
+    "fiber": 2,
+    "sugar": 10,
+    "sodium": 40
   }
 }
