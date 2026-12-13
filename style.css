@@ -251,3 +251,31 @@ label { display: block; font-size: .78rem; color: var(--text-muted); margin: 14p
   width: 100%; padding: 12px; margin-top: 6px; border: none; background: none;
   color: var(--text-muted); font-size: .88rem; font-weight: 500;
 }
+
+/* ---------- hall chips ---------- */
+
+.chips { display: flex; gap: 8px; margin-top: 10px; }
+.chip {
+  flex: 1; padding: 9px 4px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text-muted); font-size: .85rem; font-weight: 600;
+}
+.chip.on { background: var(--grad); border-color: transparent; color: #fff; }
+
+/* ---------- plate scan sheet ---------- */
+
+.primary.hidden { display: none; }
+#scan-list { max-height: 46vh; overflow-y: auto; margin-top: 8px; }
+.scan-row { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+.scan-row input { width: 22px; height: 22px; accent-color: var(--green); flex: 0 0 auto; }
+.scan-name { flex: 1; font-size: .92rem; font-weight: 600; }
+.scan-qty { display: flex; align-items: center; gap: 8px; font-variant-numeric: tabular-nums; }
+.scan-qty button {
+  width: 30px; height: 30px; border-radius: 15px; border: 1px solid var(--border);
+  background: var(--surface2); font-size: 1.05rem;
+}
+.scan-qty span { min-width: 26px; text-align: center; font-weight: 700; }
+.scan-cal { min-width: 40px; text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+#scan-meal {
+  width: 100%; margin-top: 12px; padding: 11px; border-radius: 10px; font-size: 1rem;
+  background: var(--surface2); border: 1px solid var(--border);
+}

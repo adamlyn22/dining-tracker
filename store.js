@@ -6,9 +6,100 @@ const MACRO_SPLIT = { protein: 0.30, carbs: 0.40, fat: 0.30 };
 const CAL_PER_G = { protein: 4, carbs: 4, fat: 9 };
 const MACROS = ["protein", "carbs", "fat"];
 
-function todayKey() {
-  return `log-${new Date().toISOString().split("T")[0]}`;
+// Local date, not toISOString(): UTC rolls over at 7pm ET, which put every dinner on tomorrow's
+// log and tomorrow's (nonexistent) menu.
+function localDate(d = new Date()) {
+  const p = (n) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
 }
+
+function todayKey() {
+  return `log-${localDate()}`;
+}
+
+/* ---------------- halls, meal period ---------------- */
+
+// Coordinates from OpenStreetMap (Leo O'Donovan Dining Hall, Darnall Hall = Epi's, Leavey Center
+// = Royal Jacket). Phone GPS indoors is rough, hence the 300m cutoff and the manual chips.
+const HALLS = {
+  leos: { name: "Leo's", lat: 38.90642, lon: -77.07518 },
+  epis: { name: "Epi's", lat: 38.91136, lon: -77.07365 },
+  royaljacket: { name: "Royal Jacket", lat: 38.91, lon: -77.07491 },
+};
+const HALL_RADIUS_M = 300;
+
+function distanceM(lat1, lon1, lat2, lon2) {
+  const rad = Math.PI / 180;
+  const a = Math.sin(((lat2 - lat1) * rad) / 2) ** 2 +
+    Math.cos(lat1 * rad) * Math.cos(lat2 * rad) * Math.sin(((lon2 - lon1) * rad) / 2) ** 2;
+  return 12742000 * Math.asin(Math.sqrt(a));
+}
+
+function nearestHall(lat, lon) {
+  let best = null, bestD = Infinity;
+  for (const [id, h] of Object.entries(HALLS)) {
+    const d = distanceM(lat, lon, h.lat, h.lon);
+    if (d < bestD) { best = id; bestD = d; }
+  }
+  return bestD <= HALL_RADIUS_M ? best : null;
+}
+
+function mealForHour(hour) {
+  return hour < 11 ? "breakfast" : hour < 16 ? "lunch" : "dinner";
+}
+
+// Menu items for one hall and meal. "other" = the hall's always-on stations (and all of Royal
+// Jacket), so they belong in every meal's list.
+function hallItems(menu, hall, meal) {
+  return menu.filter((i) => i.locationId === hall && (!meal || i.mealPeriod === meal || i.mealPeriod === "other"));
+}
+
+/* ---------------- sync (Netlify Blobs via /api/kv) ---------------- */
+// Safari (opened by an iPhone Shortcut) and the home-screen app have separate localStorage on iOS,
+// so the log lives on the server too. Last write wins by timestamp; whole-day arrays, one user.
+
+function getToken() {
+  return localStorage.getItem("token") || "";
+}
+
+async function kvFetch(key, init = {}) {
+  const token = getToken();
+  if (!token) throw new Error("no token");
+  const res = await fetch(`/api/kv?key=${encodeURIComponent(key)}`, {
+    ...init,
+    headers: { "x-token": token, "content-type": "application/json" },
+  });
+  if (!res.ok) throw new Error(`kv ${res.status}`);
+  return res.json();
+}
+
+function localStamp(key) {
+  return Number(localStorage.getItem(`ts-${key}`)) || 0;
+}
+
+// Write-through: stamp locally, then push best-effort. A failed push is picked up by the next
+// syncKey() (local stamp newer than the server's).
+function touch(key, value) {
+  const ts = Date.now();
+  localStorage.setItem(`ts-${key}`, String(ts));
+  kvFetch(key, { method: "PUT", body: JSON.stringify({ v: value, ts }) }).catch(() => {});
+}
+
+// Reconcile one key. apply(value) writes the server's value into localStorage.
+async function syncKey(key, read, apply) {
+  try {
+    const remote = await kvFetch(key);
+    const local = localStamp(key);
+    if (remote.ts && remote.ts > local) {
+      apply(remote.v);
+      localStorage.setItem(`ts-${key}`, String(remote.ts));
+      return true;
+    }
+    if (local > (remote.ts || 0)) touch(key, read());
+  } catch (e) { /* offline or no token: local only */ }
+  return false;
+}
+
 
 function getGoal() {
   return Number(localStorage.getItem("goal")) || DEFAULT_GOAL;
@@ -16,6 +107,16 @@ function getGoal() {
 
 function setGoal(value) {
   localStorage.setItem("goal", String(value));
+  touch("settings", getSettings());
+}
+
+function getSettings() {
+  return { goal: getGoal(), macroGoals: getMacroOverrides() };
+}
+
+function applySettings(s) {
+  if (s.goal) localStorage.setItem("goal", String(s.goal));
+  localStorage.setItem("macroGoals", JSON.stringify(s.macroGoals || {}));
 }
 
 function derivedMacroGoals(calorieGoal) {
@@ -52,6 +153,7 @@ function resolveMacroOverrides(prefill, values, prior) {
 
 function saveMacroOverrides(overrides) {
   localStorage.setItem("macroGoals", JSON.stringify(overrides));
+  touch("settings", getSettings());
 }
 
 function computeEntry(nutrition, quantity) {
@@ -70,6 +172,7 @@ function getTodayLog() {
 
 function saveLog(log) {
   localStorage.setItem(todayKey(), JSON.stringify(log));
+  touch(todayKey(), log);
 }
 
 function addLogEntry(recipeId, name, nutrition, quantity, mealPeriod) {

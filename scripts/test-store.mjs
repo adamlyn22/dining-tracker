@@ -51,3 +51,25 @@ assert.strictEqual(totals.calories, 500, `expected 500 total cal, got ${totals.c
 assert.strictEqual(totals.protein, 48, `expected 48g total protein, got ${totals.protein}`);
 
 console.log("ok: quantity scaling linear, macro goals sum to the calorie goal, totals add up");
+
+// ---- halls, meal period, local date, hall filtering ----
+const { nearestHall, mealForHour, hallItems, localDate } = sandbox;
+assert.strictEqual(nearestHall(38.9065, -77.0752), "leos");
+assert.strictEqual(nearestHall(38.9113, -77.0737), "epis");
+assert.strictEqual(nearestHall(38.9100, -77.0749), "royaljacket");
+assert.strictEqual(nearestHall(38.8895, -77.0353), null, "National Mall is not a hall");
+assert.deepStrictEqual([8, 12, 19].map(mealForHour), ["breakfast", "lunch", "dinner"]);
+
+// 8pm ET on Dec 13 is already Dec 14 in UTC; the log/menu date must stay Dec 13.
+assert.strictEqual(localDate(new Date(2026, 11, 13, 20, 0)), "2026-12-13");
+
+const menu = [
+  { locationId: "leos", mealPeriod: "lunch", recipeId: "1" },
+  { locationId: "leos", mealPeriod: "dinner", recipeId: "2" },
+  { locationId: "leos", mealPeriod: "other", recipeId: "3" },
+  { locationId: "royaljacket", mealPeriod: "other", recipeId: "4" },
+];
+assert.deepStrictEqual(hallItems(menu, "leos", "lunch").map((i) => i.recipeId), ["1", "3"]);
+assert.deepStrictEqual(hallItems(menu, "royaljacket", "dinner").map((i) => i.recipeId), ["4"]);
+assert.strictEqual(hallItems(menu, "leos").length, 3);
+console.log("hall/meal/date checks passed");

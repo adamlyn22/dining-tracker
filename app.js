@@ -23,13 +23,14 @@ const FAVORITES = [
 let MENU = [];
 let NUTRITION = {};
 let pickerMeal = null;
+let currentHall = "leos";
 let pending = null;
 let pendingQty = 1;
 
 /* ---------------- data ---------------- */
 
 async function loadData() {
-  const date = new Date().toISOString().split("T")[0];
+  const date = localDate();
   const cacheKey = `menu-cache-${date}`;
   try {
     const [menuRes, nutritionRes] = await Promise.all([
@@ -151,6 +152,37 @@ function renderMeals(log) {
   }
 }
 
+function renderHalls() {
+  const row = $("halls");
+  row.innerHTML = "";
+  for (const [id, h] of Object.entries(HALLS)) {
+    const b = document.createElement("button");
+    b.className = "chip" + (id === currentHall ? " on" : "");
+    b.textContent = h.name;
+    b.onclick = () => { setHall(id); };
+    row.appendChild(b);
+  }
+}
+
+function setHall(id) {
+  currentHall = id;
+  localStorage.setItem("hall", id);
+  renderHalls();
+}
+
+// ?hall=leos (from an iPhone Shortcut) wins, then GPS, then the last hall used. GPS only works
+// while the app is open, and silently does nothing if permission is denied or you're off campus.
+function pickHall() {
+  const fromUrl = new URLSearchParams(location.search).get("hall");
+  if (HALLS[fromUrl]) return setHall(fromUrl);
+  setHall(HALLS[localStorage.getItem("hall")] ? localStorage.getItem("hall") : "leos");
+  navigator.geolocation?.getCurrentPosition(
+    (p) => { const h = nearestHall(p.coords.latitude, p.coords.longitude); if (h) setHall(h); },
+    () => {},
+    { enableHighAccuracy: true, timeout: 6000, maximumAge: 60000 }
+  );
+}
+
 function render(log = getTodayLog()) {
   renderSummary(log);
   renderMeals(log);
@@ -166,10 +198,11 @@ function renderPicker(query = "") {
   // Favorites aren't tied to a meal period, so they show up in every picker and in search.
   const favMatches = FAVORITES.filter((f) => !q || f.name.toLowerCase().includes(q));
 
-  // Searching looks across the whole day's menu; browsing stays scoped to the meal you tapped.
+  // Searching looks across the whole day's menu at this hall; browsing stays scoped to the meal you tapped.
+  const hallMenu = hallItems(MENU, currentHall);
   let items = q
-    ? MENU.filter((i) => i.name.toLowerCase().includes(q))
-    : MENU.filter((i) => i.mealPeriod === pickerMeal);
+    ? hallMenu.filter((i) => i.name.toLowerCase().includes(q))
+    : hallItems(MENU, currentHall, pickerMeal);
   items = [...favMatches, ...items];
 
   const seen = new Set();
@@ -250,16 +283,120 @@ function updateQty() {
     `${Math.round(m.calories)} cal · ${m.protein}P · ${m.carbs}C · ${m.fat}F`;
 }
 
+/* ---------------- plate photo ---------------- */
+
+let scanRows = [];
+
+// Shrink before upload: phone photos are 3-8 MB, the model doesn't need more than ~1000px.
+function photoToJpeg(file, max = 1024) {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => {
+      const k = Math.min(1, max / Math.max(img.width, img.height));
+      const c = document.createElement("canvas");
+      c.width = Math.round(img.width * k);
+      c.height = Math.round(img.height * k);
+      c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+      URL.revokeObjectURL(img.src);
+      resolve(c.toDataURL("image/jpeg", 0.8).split(",")[1]);
+    };
+    img.onerror = reject;
+    img.src = URL.createObjectURL(file);
+  });
+}
+
+function setScanStatus(text) {
+  $("scan-status").textContent = text;
+}
+
+async function scanPhoto(file) {
+  $("scan-sheet").classList.remove("hidden");
+  $("scan-list").innerHTML = "";
+  $("scan-add").classList.add("hidden");
+  $("scan-meal").value = mealForHour(new Date().getHours());
+  setScanStatus("Reading your plate…");
+  try {
+    // Offer every item the hall has today (any meal): you may be eating dinner food at 3pm.
+    const seen = new Set();
+    const offered = hallItems(MENU, currentHall).filter((i) => !seen.has(i.recipeId) && seen.add(i.recipeId));
+    const payload = offered.map((i) => ({ id: i.recipeId, name: i.name, serving: NUTRITION[i.recipeId]?.servingSize }));
+    const res = await fetch("/api/identify", {
+      method: "POST",
+      headers: { "x-token": getToken(), "content-type": "application/json" },
+      body: JSON.stringify({ image: await photoToJpeg(file), items: payload }),
+    });
+    if (!res.ok) throw new Error(res.status === 401 ? "Not signed in (open your setup link once)" : `Server error ${res.status}`);
+    const { items } = await res.json();
+    const byId = Object.fromEntries(offered.map((i) => [i.recipeId, i]));
+    scanRows = items.filter((r) => byId[r.id] && NUTRITION[r.id])
+      .map((r) => ({ item: byId[r.id], info: NUTRITION[r.id], qty: r.qty, on: true }));
+    if (!scanRows.length) return setScanStatus("Couldn't match anything. Close this and add by hand.");
+    setScanStatus("Check what's on your plate");
+    renderScanRows();
+  } catch (e) {
+    setScanStatus(e.message || "Something went wrong");
+  }
+}
+
+function renderScanRows() {
+  const list = $("scan-list");
+  list.innerHTML = "";
+  scanRows.forEach((row, idx) => {
+    const el = document.createElement("div");
+    el.className = "scan-row";
+    el.innerHTML =
+      `<input type="checkbox" ${row.on ? "checked" : ""} aria-label="Include">` +
+      `<div class="scan-name"></div>` +
+      `<div class="scan-qty"><button aria-label="Less">&minus;</button><span>${row.qty}</span><button aria-label="More">+</button></div>` +
+      `<div class="scan-cal">${Math.round(computeEntry(row.info, row.qty).calories)}</div>`;
+    el.querySelector(".scan-name").textContent = row.item.name;
+    el.querySelector("input").onchange = (e) => { row.on = e.target.checked; renderScanRows(); };
+    const [minus, plus] = el.querySelectorAll(".scan-qty button");
+    minus.onclick = () => { row.qty = Math.max(0.5, row.qty - 0.5); renderScanRows(); };
+    plus.onclick = () => { row.qty += 0.5; renderScanRows(); };
+    list.appendChild(el);
+  });
+  const picked = scanRows.filter((r) => r.on);
+  const cals = Math.round(picked.reduce((s, r) => s + computeEntry(r.info, r.qty).calories, 0));
+  $("scan-add").textContent = `Add ${picked.length} item${picked.length === 1 ? "" : "s"} · ${cals} cal`;
+  $("scan-add").classList.toggle("hidden", !picked.length);
+}
+
 /* ---------------- init ---------------- */
 
 async function init() {
+  // Setup link looks like https://site/#t=SECRET. Stored once per browser/home-screen app.
+  const t = new URLSearchParams(location.hash.slice(1)).get("t");
+  if (t) localStorage.setItem("token", t);
+
   const { menu, nutrition } = await loadData();
   MENU = menu.items;
   NUTRITION = nutrition;
   for (const fav of FAVORITES) {
     NUTRITION[fav.recipeId] = { ...fav.nutrition, servingSize: fav.servingSize };
   }
+  pickHall();
   render();
+
+  // Pull the diary and goals from the server (the other browser may have logged), re-render if newer.
+  syncKey("settings", getSettings, applySettings).then((changed) => changed && render());
+  syncKey(todayKey(), getTodayLog, (v) => localStorage.setItem(todayKey(), JSON.stringify(v)))
+    .then((changed) => changed && render());
+
+  $("open-scan").onclick = () => $("scan-input").click();
+  $("scan-input").onchange = (e) => {
+    const file = e.target.files[0];
+    e.target.value = "";
+    if (file) scanPhoto(file);
+  };
+  $("scan-cancel").onclick = () => $("scan-sheet").classList.add("hidden");
+  $("scan-add").onclick = () => {
+    for (const r of scanRows.filter((r) => r.on)) {
+      addLogEntry(r.item.recipeId, r.item.name, r.info, r.qty, $("scan-meal").value);
+    }
+    $("scan-sheet").classList.add("hidden");
+    render();
+  };
 
   $("picker-back").onclick = closePicker;
   $("search").addEventListener("input", (e) => renderPicker(e.target.value));

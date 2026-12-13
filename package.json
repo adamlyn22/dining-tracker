@@ -6,10 +6,11 @@
   "type": "module",
   "scripts": {
     "scrape": "node scripts/scrape.mjs",
-    "test": "node scripts/test-scrape.mjs && node scripts/test-store.mjs"
+    "test": "node scripts/test-scrape.mjs && node scripts/test-store.mjs && node scripts/test-identify.mjs"
   },
   "license": "ISC",
   "dependencies": {
+    "@netlify/blobs": "^11.1.13",
     "cheerio": "^1.2.0"
   }
 }
