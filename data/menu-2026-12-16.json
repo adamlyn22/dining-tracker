@@ -30,6 +30,20 @@
       "recipeId": "5334"
     },
     {
+      "name": "Southern Biscuit",
+      "station": "Comfort",
+      "mealPeriod": "breakfast",
+      "locationId": "leos",
+      "recipeId": "2361"
+    },
+    {
+      "name": "Sausage Gravy",
+      "station": "Comfort",
+      "mealPeriod": "breakfast",
+      "locationId": "leos",
+      "recipeId": "7418"
+    },
+    {
       "name": "Golden Waffles",
       "station": "Waffles/Bagel",
       "mealPeriod": "breakfast",
@@ -142,13 +156,6 @@
       "recipeId": "1796"
     },
     {
-      "name": "Bacon Pieces",
-      "station": "Grill",
-      "mealPeriod": "breakfast",
-      "locationId": "leos",
-      "recipeId": "7037"
-    },
-    {
       "name": "Shredded Mozzarella",
       "station": "Grill",
       "mealPeriod": "breakfast",
@@ -170,18 +177,25 @@
       "recipeId": "5223"
     },
     {
-      "name": "Buttered Croissant",
-      "station": "Grill",
-      "mealPeriod": "breakfast",
-      "locationId": "leos",
-      "recipeId": "2533"
-    },
-    {
       "name": "Hard Boiled Egg",
       "station": "Grill",
       "mealPeriod": "breakfast",
       "locationId": "leos",
       "recipeId": "648"
+    },
+    {
+      "name": "Diced Ham",
+      "station": "Grill",
+      "mealPeriod": "breakfast",
+      "locationId": "leos",
+      "recipeId": "6586"
+    },
+    {
+      "name": "Tomatoes",
+      "station": "Grill",
+      "mealPeriod": "breakfast",
+      "locationId": "leos",
+      "recipeId": "336"
     },
     {
       "name": "Carrot Raisin Mini Muffin",
@@ -224,6 +238,20 @@
       "mealPeriod": "breakfast",
       "locationId": "leos",
       "recipeId": "5301"
+    },
+    {
+      "name": "Pancakes",
+      "station": "True Balance",
+      "mealPeriod": "breakfast",
+      "locationId": "leos",
+      "recipeId": "3877"
+    },
+    {
+      "name": "Fresh Fruit Salad",
+      "station": "True Balance",
+      "mealPeriod": "breakfast",
+      "locationId": "leos",
+      "recipeId": "297"
     },
     {
       "name": "Beyond Sausage®",
@@ -275,13 +303,6 @@
       "recipeId": "5303"
     },
     {
-      "name": "Old Fashioned Oatmeal",
-      "station": "Produce Market",
-      "mealPeriod": "breakfast",
-      "locationId": "leos",
-      "recipeId": "1640"
-    },
-    {
       "name": "Grits",
       "station": "Produce Market",
       "mealPeriod": "breakfast",
@@ -308,6 +329,20 @@
       "mealPeriod": "breakfast",
       "locationId": "leos",
       "recipeId": "157"
+    },
+    {
+      "name": "Old Fashioned Oatmeal",
+      "station": "Produce Market",
+      "mealPeriod": "breakfast",
+      "locationId": "leos",
+      "recipeId": "1640"
+    },
+    {
+      "name": "Honeydew Melon",
+      "station": "Produce Market",
+      "mealPeriod": "breakfast",
+      "locationId": "leos",
+      "recipeId": "347"
     },
     {
       "name": "Coke",
@@ -422,6 +457,20 @@
       "recipeId": "5334"
     },
     {
+      "name": "Southern Biscuit",
+      "station": "Comfort",
+      "mealPeriod": "other",
+      "locationId": "leos",
+      "recipeId": "2361"
+    },
+    {
+      "name": "Sausage Gravy",
+      "station": "Comfort",
+      "mealPeriod": "other",
+      "locationId": "leos",
+      "recipeId": "7418"
+    },
+    {
       "name": "Golden Waffles",
       "station": "Waffles/Bagel",
       "mealPeriod": "other",
@@ -520,13 +569,6 @@
       "recipeId": "5303"
     },
     {
-      "name": "Old Fashioned Oatmeal",
-      "station": "Produce Market",
-      "mealPeriod": "other",
-      "locationId": "leos",
-      "recipeId": "1640"
-    },
-    {
       "name": "Grits",
       "station": "Produce Market",
       "mealPeriod": "other",
@@ -553,6 +595,20 @@
       "mealPeriod": "other",
       "locationId": "leos",
       "recipeId": "157"
+    },
+    {
+      "name": "Old Fashioned Oatmeal",
+      "station": "Produce Market",
+      "mealPeriod": "other",
+      "locationId": "leos",
+      "recipeId": "1640"
+    },
+    {
+      "name": "Honeydew Melon",
+      "station": "Produce Market",
+      "mealPeriod": "other",
+      "locationId": "leos",
+      "recipeId": "347"
     },
     {
       "name": "Coke",
@@ -667,11 +723,11 @@
       "recipeId": "6774"
     },
     {
-      "name": "Turkey Sausage Patty",
+      "name": "Turkey Sausage Link",
       "station": "Comfort",
       "mealPeriod": "lunch",
       "locationId": "leos",
-      "recipeId": "3559"
+      "recipeId": "5220"
     },
     {
       "name": "Golden Waffles",
@@ -856,18 +912,18 @@
       "recipeId": "789"
     },
     {
-      "name": "Vegetarian Minestrone Soup",
-      "station": "Soup",
-      "mealPeriod": "lunch",
-      "locationId": "leos",
-      "recipeId": "7901"
-    },
-    {
       "name": "Broccoli Cheddar Soup",
       "station": "Soup",
       "mealPeriod": "lunch",
       "locationId": "leos",
       "recipeId": "7900"
+    },
+    {
+      "name": "Garden Vegetable Soup",
+      "station": "Soup",
+      "mealPeriod": "lunch",
+      "locationId": "leos",
+      "recipeId": "7967"
     },
     {
       "name": "Three Cheese Penne",
@@ -968,25 +1024,11 @@
       "recipeId": "5562"
     },
     {
-      "name": "Fudge Brownie Cookie",
+      "name": "Vegetarian Baked Beans",
       "station": "True Balance",
       "mealPeriod": "lunch",
       "locationId": "leos",
-      "recipeId": "8161"
-    },
-    {
-      "name": "Fudge Brownie Cookie",
-      "station": "True Balance",
-      "mealPeriod": "lunch",
-      "locationId": "leos",
-      "recipeId": "8161"
-    },
-    {
-      "name": "Smoked Paprika Roasted Potatoes",
-      "station": "True Balance",
-      "mealPeriod": "lunch",
-      "locationId": "leos",
-      "recipeId": "8112"
+      "recipeId": "8296"
     },
     {
       "name": "Honey-Glazed Vegetable Medley",
@@ -1008,6 +1050,13 @@
       "mealPeriod": "lunch",
       "locationId": "leos",
       "recipeId": "86"
+    },
+    {
+      "name": "Chocolate Chunk Cookie",
+      "station": "True Balance",
+      "mealPeriod": "lunch",
+      "locationId": "leos",
+      "recipeId": "8162"
     },
     {
       "name": "Brown Rice & Lentils",
@@ -1176,6 +1225,13 @@
       "mealPeriod": "lunch",
       "locationId": "leos",
       "recipeId": "5303"
+    },
+    {
+      "name": "Non-fat Strawberry Greek Yogurt",
+      "station": "Produce Market",
+      "mealPeriod": "lunch",
+      "locationId": "leos",
+      "recipeId": "3405"
     },
     {
       "name": "Fresh Fruit Salad",

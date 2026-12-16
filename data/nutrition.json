@@ -11406,6 +11406,17 @@
     "sugar": 2,
     "sodium": 390
   },
+  "6586": {
+    "name": "Diced Ham",
+    "servingSize": "3 oz",
+    "calories": 120,
+    "protein": 16,
+    "carbs": 0.94,
+    "fat": 5,
+    "fiber": 0,
+    "sugar": 0.82,
+    "sodium": 1060
+  },
   "6587": {
     "name": "Just® Scrambled Eggs",
     "servingSize": "1 Serving",
@@ -17279,5 +17290,16 @@
     "fiber": 2,
     "sugar": 10,
     "sodium": 40
+  },
+  "8296": {
+    "name": "Vegetarian Baked Beans",
+    "servingSize": "0.5 cup",
+    "calories": 220,
+    "protein": 11,
+    "carbs": 43,
+    "fat": 1,
+    "fiber": 8,
+    "sugar": 14,
+    "sodium": 510
   }
 }
