@@ -4421,6 +4421,17 @@
     "sugar": 10,
     "sodium": 35
   },
+  "1617": {
+    "name": "Cavatappi Pasta",
+    "servingSize": "½ cup",
+    "calories": 90,
+    "protein": 3,
+    "carbs": 19,
+    "fat": 0,
+    "fiber": 0.89,
+    "sugar": 0.89,
+    "sodium": 0
+  },
   "1620": {
     "name": "Sweet & Sour Meatballs",
     "servingSize": "1 each",
@@ -5410,6 +5421,17 @@
     "fiber": 0,
     "sugar": 0,
     "sodium": 530
+  },
+  "2396": {
+    "name": "Seasoned Peas & Carrots",
+    "servingSize": "½ cup",
+    "calories": 45,
+    "protein": 3,
+    "carbs": 9,
+    "fat": 0,
+    "fiber": 3,
+    "sugar": 4,
+    "sodium": 200
   },
   "2397": {
     "name": "Chicken & Whole-Grain Penne Cacciatore",
@@ -12583,6 +12605,17 @@
     "sugar": 1,
     "sodium": 770
   },
+  "7171": {
+    "name": "Crispy Shoestring Fries",
+    "servingSize": "1 serving",
+    "calories": 300,
+    "protein": 1,
+    "carbs": 28,
+    "fat": 17,
+    "fiber": 1,
+    "sugar": 1,
+    "sodium": 540
+  },
   "7172": {
     "name": "Lemon Beet Tahini",
     "servingSize": "2 oz",
@@ -17290,6 +17323,17 @@
     "fiber": 2,
     "sugar": 10,
     "sodium": 40
+  },
+  "8292": {
+    "name": "Broccoli Cheddar Soup",
+    "servingSize": "8 floz",
+    "calories": 250,
+    "protein": 7,
+    "carbs": 11,
+    "fat": 20,
+    "fiber": 2,
+    "sugar": 1,
+    "sodium": 1050
   },
   "8296": {
     "name": "Vegetarian Baked Beans",
