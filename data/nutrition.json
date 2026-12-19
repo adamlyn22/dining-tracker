@@ -1737,6 +1737,17 @@
     "sugar": 0,
     "sodium": 20
   },
+  "492": {
+    "name": "Corn",
+    "servingSize": "½ cup",
+    "calories": 50,
+    "protein": 2,
+    "carbs": 12,
+    "fat": 0,
+    "fiber": 1,
+    "sugar": 1,
+    "sodium": 0
+  },
   "494": {
     "name": "Croutons",
     "servingSize": "¼ cup",
@@ -1813,6 +1824,17 @@
     "fiber": 0,
     "sugar": 0,
     "sodium": 15
+  },
+  "505": {
+    "name": "Sliced Green Bell Peppers",
+    "servingSize": "2 Tbsp",
+    "calories": 5,
+    "protein": 0,
+    "carbs": 1,
+    "fat": 0,
+    "fiber": 0,
+    "sugar": 0.68,
+    "sodium": 0
   },
   "506": {
     "name": "Sliced Red Onion",
@@ -4453,6 +4475,17 @@
     "fiber": 0.74,
     "sugar": 9,
     "sodium": 140
+  },
+  "1623": {
+    "name": "Mini Corn Muffin",
+    "servingSize": "1 each",
+    "calories": 90,
+    "protein": 1,
+    "carbs": 17,
+    "fat": 4,
+    "fiber": 0,
+    "sugar": 7,
+    "sodium": 190
   },
   "1628": {
     "name": "Creamy Vegan Coleslaw",
@@ -17247,6 +17280,28 @@
     "sugar": 0.95,
     "sodium": 230
   },
+  "8270": {
+    "name": "Lemon Poppy Mini Muffin",
+    "servingSize": "1 each",
+    "calories": 210,
+    "protein": 2,
+    "carbs": 37,
+    "fat": 6,
+    "fiber": 0.61,
+    "sugar": 20,
+    "sodium": 320
+  },
+  "8271": {
+    "name": "Chicken Chili Verde Emanadas",
+    "servingSize": "1 each",
+    "calories": 510,
+    "protein": 11,
+    "carbs": 39,
+    "fat": 34,
+    "fiber": 2,
+    "sugar": 0.84,
+    "sodium": 610
+  },
   "8272": {
     "name": "Strawberry Overnight Oats",
     "servingSize": "4 floz",
@@ -17323,6 +17378,17 @@
     "fiber": 2,
     "sugar": 10,
     "sodium": 40
+  },
+  "8289": {
+    "name": "JUST Egg Patty",
+    "servingSize": "1 each",
+    "calories": 100,
+    "protein": 7,
+    "carbs": 2,
+    "fat": 7,
+    "fiber": 2,
+    "sugar": 0,
+    "sodium": 260
   },
   "8292": {
     "name": "Broccoli Cheddar Soup",
