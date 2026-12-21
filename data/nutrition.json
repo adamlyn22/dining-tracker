@@ -2144,6 +2144,17 @@
     "sugar": 114,
     "sodium": 4700
   },
+  "638": {
+    "name": "Cooked Barley",
+    "servingSize": "1 oz",
+    "calories": 30,
+    "protein": 0.83,
+    "carbs": 6,
+    "fat": 0,
+    "fiber": 1,
+    "sugar": 0,
+    "sodium": 0
+  },
   "641": {
     "name": "Sunflower Seeds",
     "servingSize": "1 tsp",
@@ -2473,6 +2484,17 @@
     "fiber": 0,
     "sugar": 0,
     "sodium": 90
+  },
+  "760": {
+    "name": "Chunk Light Tuna Salad",
+    "servingSize": "113 g",
+    "calories": 140,
+    "protein": 19,
+    "carbs": 0.76,
+    "fat": 8,
+    "fiber": 0,
+    "sugar": 0,
+    "sodium": 330
   },
   "763": {
     "name": "Plant-Based Paella",
@@ -4278,6 +4300,17 @@
     "sugar": 34,
     "sodium": 190
   },
+  "1517": {
+    "name": "Greek Quinoa Salad 2",
+    "servingSize": "½ cup",
+    "calories": 120,
+    "protein": 4,
+    "carbs": 12,
+    "fat": 6,
+    "fiber": 2,
+    "sugar": 1,
+    "sodium": 170
+  },
   "1520": {
     "name": "Cellentani Alfredo with Ham & Broccoli",
     "servingSize": "8 oz",
@@ -5234,6 +5267,17 @@
     "fiber": 0.9,
     "sugar": 0,
     "sodium": 60
+  },
+  "2207": {
+    "name": "Roasted Corn 3",
+    "servingSize": "½ cup",
+    "calories": 60,
+    "protein": 2,
+    "carbs": 14,
+    "fat": 0.5,
+    "fiber": 1,
+    "sugar": 2,
+    "sodium": 50
   },
   "2208": {
     "name": "Radish",
@@ -10372,6 +10416,17 @@
     "sugar": 0,
     "sodium": 130
   },
+  "6035": {
+    "name": "Hummus",
+    "servingSize": "2 oz",
+    "calories": 140,
+    "protein": 4,
+    "carbs": 9,
+    "fat": 10,
+    "fiber": 4,
+    "sugar": 0,
+    "sodium": 240
+  },
   "6036": {
     "name": "Cheddar Cheese Sauce - catering",
     "servingSize": "2 Tbsp",
@@ -11801,6 +11856,17 @@
     "fiber": 1,
     "sugar": 1,
     "sodium": 280
+  },
+  "6700": {
+    "name": "Penne Broccoli Salad",
+    "servingSize": "1 each",
+    "calories": 120,
+    "protein": 4,
+    "carbs": 21,
+    "fat": 2.5,
+    "fiber": 1,
+    "sugar": 1,
+    "sodium": 130
   },
   "6703": {
     "name": "Hot Dog Bun",
@@ -17411,5 +17477,16 @@
     "fiber": 8,
     "sugar": 14,
     "sodium": 510
+  },
+  "8300": {
+    "name": "Sweet Potato Hummus",
+    "servingSize": "1 each",
+    "calories": 120,
+    "protein": 2,
+    "carbs": 28,
+    "fat": 0,
+    "fiber": 4,
+    "sugar": 2,
+    "sodium": 160
   }
 }
